@@ -5,4 +5,8 @@ ripgrep
 fd-find
 nodejs
 npm
+clang
+clang-format
+clang-tidy
+clangd
 build-essential
