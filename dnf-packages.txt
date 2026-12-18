@@ -1,0 +1,13 @@
+neovim
+tmux
+git
+ripgrep
+fd-find
+nodejs
+nodejs-npm
+clang
+clang-tools-extra
+gcc
+gcc-c++
+make
+wl-clipboard
